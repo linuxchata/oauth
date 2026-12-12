@@ -33,6 +33,6 @@ public static class GrantType
         Implicit,
         ClientCredentials,
         ResourceOwnerCredentials,
-        DeviceCode
+        DeviceCode,
     ];
 }

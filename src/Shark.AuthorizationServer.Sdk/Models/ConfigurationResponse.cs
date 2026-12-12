@@ -2,8 +2,8 @@
 
 namespace Shark.AuthorizationServer.Sdk.Models;
 
-public sealed class IntrospectResponse
+public sealed class ConfigurationResponse
 {
-    [JsonPropertyName("active")]
-    public required bool Active { get; set; }
+    [JsonPropertyName("jwks_uri")]
+    public required string JsonWebKeySetEndpoint { get; set; }
 }
